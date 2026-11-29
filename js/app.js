@@ -1,4 +1,4 @@
-import { flattenSessions, KIND_LABEL } from "./ics.js?v=5";
+import { flattenSessions, KIND_LABEL } from "./ics.js?v=6";
 
 // ---------- État & réglages ----------
 const DEFAULTS = {
@@ -416,9 +416,25 @@ function renderList() {
   $("#list").innerHTML = html;
 }
 
+// Programme resté sans vérification trop longtemps : la vérification automatique n'a pas tourné.
+// La routine passe jeudi, samedi et dimanche : au-delà de 5 jours, c'est qu'au moins un passage a échoué.
+const STALE_DAYS = 5;
+function staleAlert(now) {
+  const upd = Date.parse(data.updatedAt || "");
+  if (!upd) return null;
+  const days = Math.floor((now - upd) / 86400000);
+  if (days < STALE_DAYS) return null;
+  return {
+    title: `Programme non vérifié depuis ${days} jours`,
+    text: "La vérification automatique ne s'est pas faite : des courses ou des horaires peuvent manquer.",
+  };
+}
+
 function renderAlerts() {
   const now = Date.now();
   const active = (data.alerts || []).filter((a) => !a.until || Date.parse(a.until) > now);
+  const stale = staleAlert(now);
+  if (stale) active.unshift(stale);
   $("#alerts").innerHTML = active.map((a) => `<div class="alert"><span>⚠️</span><div><b>${escapeHtml(a.title)}</b><br>${escapeHtml(a.text)}</div></div>`).join("");
 }
 

@@ -1,6 +1,6 @@
 // Service worker : l'app s'ouvre même hors ligne, le programme est toujours rechargé en priorité depuis le réseau.
 // Changer VERSION à chaque publication du code (même valeur que dans index.html et app.js).
-const VERSION = "5";
+const VERSION = "6";
 const CACHE = `a8a-paddock-v${VERSION}`;
 const SHELL = ["./", "index.html", `css/styles.css?v=${VERSION}`, `js/app.js?v=${VERSION}`, `js/ics.js?v=${VERSION}`, "manifest.webmanifest", "icons/icon.svg"];
 
