@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T05:09:22Z",
-  "checkedBy": "Correction Claude du 29/11 (vérification complète du week-end et de la suite)",
+  "updatedAt": "2026-11-29T06:09:00Z",
+  "checkedBy": "Routine dimanche",
   "alerts": [
     { "id": "2026-11-29-fe-djeddah-reporte", "title": "Formule E : Djeddah reporté", "text": "L'E-Prix de Djeddah (18-19 décembre) est reporté aux 16-17 avril 2027. La saison commence à Mexico le 16 janvier.", "until": "2026-12-20T00:00:00Z" }
   ],
@@ -9,7 +9,7 @@
     "f1tv": { "name": "F1 TV Pro", "platform": "Site officiel F1 (hors France)", "url": "https://f1tv.formula1.com/" },
     "videopass": { "name": "MotoGP VideoPass", "platform": "Site officiel MotoGP", "url": "https://www.motogp.com/en/videopass" },
     "fia-macau": { "name": "Direct FIA – Grand Prix de Macao", "platform": "Site officiel FIA", "url": "https://www.fia.com/events/fr-world-cup/season-2026/2026-macau-gp-live-stream" },
-    "supercars": { "name": "Supercars Plus", "platform": "Site officiel Supercars", "url": "https://www.supercars.com/" },
+    "supercars": { "name": "SuperView", "platform": "Site officiel Supercars (hors Australie et Nouvelle-Zélande)", "url": "https://www.supercars.com/superview/" },
     "fe": { "name": "Formula E", "platform": "Site officiel Formula E", "url": "https://www.fiaformulae.com/" },
     "gtwc-au": { "name": "GTWC Australia : où regarder", "platform": "Site officiel (direct gratuit sur la chaîne YouTube GT World hors Australie)", "url": "https://www.gt-world-challenge-australia.com/about/gt-world-challenge-australia" }
   },
@@ -111,7 +111,7 @@
       "circuit": "Lusail International Circuit",
       "country": "Qatar",
       "tz": "Asia/Qatar",
-      "tv": { "fr": ["Canal+ (à confirmer)"], "stream": ["f1tv"] },
+      "tv": { "fr": ["Canal+ Sport"], "stream": ["f1tv"] },
       "sessions": [
         { "id": "essais", "kind": "essais", "label": "Essais libres", "start": "2026-11-27T11:00:00Z", "duration": 45, "status": "confirme" },
         { "id": "qualif", "kind": "qualif", "label": "Qualifications", "start": "2026-11-27T15:00:00Z", "duration": 30, "status": "confirme" },
@@ -185,8 +185,8 @@
       "circuit": "Circuit Ricardo Tormo",
       "country": "Espagne",
       "tz": "Europe/Madrid",
-      "tv": { "fr": ["Canal+"], "stream": ["mycanal", "videopass"] },
-      "note": "Finale de la saison. Chaîne exacte du groupe Canal+ non annoncée.",
+      "tv": { "fr": ["Canal+ Sport 360"], "stream": ["mycanal", "videopass"] },
+      "note": "Finale de la saison. Grand Prix sur Canal+, autres séances sur Canal+ Sport 360.",
       "sessions": [
         { "id": "el1", "kind": "essais", "label": "Essais libres 1", "start": "2026-11-27T09:45:00Z", "duration": 45, "status": "confirme" },
         { "id": "practice", "kind": "essais", "label": "Practice", "start": "2026-11-27T14:00:00Z", "duration": 60, "status": "confirme" },
@@ -194,7 +194,7 @@
         { "id": "qualif", "kind": "qualif", "label": "Qualifications", "start": "2026-11-28T09:50:00Z", "duration": 40, "status": "confirme" },
         { "id": "sprint", "kind": "sprint", "label": "Sprint", "start": "2026-11-28T14:00:00Z", "duration": 30, "status": "confirme" },
         { "id": "warmup", "kind": "essais", "label": "Warm-up", "start": "2026-11-29T08:40:00Z", "duration": 10, "status": "confirme" },
-        { "id": "course", "kind": "course", "label": "Grand Prix", "start": "2026-11-29T13:00:00Z", "duration": 45, "status": "confirme" }
+        { "id": "course", "kind": "course", "label": "Grand Prix", "start": "2026-11-29T13:00:00Z", "duration": 45, "status": "confirme", "tv": { "fr": ["Canal+"], "stream": ["mycanal", "videopass"] } }
       ]
     },
     {
@@ -204,8 +204,8 @@
       "circuit": "Circuit Ricardo Tormo",
       "country": "Espagne",
       "tz": "Europe/Madrid",
-      "tv": { "fr": ["Canal+"], "stream": ["mycanal", "videopass"] },
-      "note": "Finale de la saison. Chaîne exacte du groupe Canal+ non annoncée.",
+      "tv": { "fr": ["Canal+ Sport 360"], "stream": ["mycanal", "videopass"] },
+      "note": "Finale de la saison.",
       "sessions": [
         { "id": "el1", "kind": "essais", "label": "Essais libres 1", "start": "2026-11-27T08:50:00Z", "duration": 40, "status": "confirme" },
         { "id": "practice", "kind": "essais", "label": "Practice", "start": "2026-11-27T13:05:00Z", "duration": 40, "status": "confirme" },
@@ -221,8 +221,8 @@
       "circuit": "Circuit Ricardo Tormo",
       "country": "Espagne",
       "tz": "Europe/Madrid",
-      "tv": { "fr": ["Canal+"], "stream": ["mycanal", "videopass"] },
-      "note": "Finale de la saison. Chaîne exacte du groupe Canal+ non annoncée.",
+      "tv": { "fr": ["Canal+ Sport 360"], "stream": ["mycanal", "videopass"] },
+      "note": "Finale de la saison.",
       "sessions": [
         { "id": "el1", "kind": "essais", "label": "Essais libres 1", "start": "2026-11-27T08:00:00Z", "duration": 35, "status": "confirme" },
         { "id": "practice", "kind": "essais", "label": "Practice", "start": "2026-11-27T12:15:00Z", "duration": 35, "status": "confirme" },
