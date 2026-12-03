@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T06:09:00Z",
-  "checkedBy": "Routine dimanche",
+  "updatedAt": "2026-12-03T16:55:00Z",
+  "checkedBy": "Routine jeudi",
   "alerts": [
     { "id": "2026-11-29-fe-djeddah-reporte", "title": "Formule E : Djeddah reporté", "text": "L'E-Prix de Djeddah (18-19 décembre) est reporté aux 16-17 avril 2027. La saison commence à Mexico le 16 janvier.", "until": "2026-12-20T00:00:00Z" }
   ],
@@ -94,14 +94,14 @@
       "circuit": "Yas Marina",
       "country": "Émirats arabes unis",
       "tz": "Asia/Dubai",
-      "tv": { "fr": ["Canal+"], "stream": ["mycanal", "f1tv"] },
-      "note": "Dernière manche de la saison 2026.",
+      "tv": { "fr": ["Canal+ Sport"], "stream": ["mycanal", "f1tv"] },
+      "note": "Dernière manche de la saison 2026. Essais et qualifications sur Canal+ Sport, Grand Prix sur Canal+.",
       "sessions": [
         { "id": "el1", "kind": "essais", "label": "Essais libres 1", "start": "2026-12-04T09:30:00Z", "duration": 60, "status": "confirme" },
         { "id": "el2", "kind": "essais", "label": "Essais libres 2", "start": "2026-12-04T13:00:00Z", "duration": 60, "status": "confirme" },
         { "id": "el3", "kind": "essais", "label": "Essais libres 3", "start": "2026-12-05T10:30:00Z", "duration": 60, "status": "confirme" },
         { "id": "qualif", "kind": "qualif", "label": "Qualifications", "start": "2026-12-05T14:00:00Z", "duration": 60, "status": "confirme" },
-        { "id": "course", "kind": "course", "label": "Grand Prix", "start": "2026-12-06T13:00:00Z", "duration": 120, "status": "confirme" }
+        { "id": "course", "kind": "course", "label": "Grand Prix", "start": "2026-12-06T13:00:00Z", "duration": 120, "status": "confirme", "tv": { "fr": ["Canal+"], "stream": ["mycanal", "f1tv"] } }
       ]
     },
     {
@@ -126,9 +126,10 @@
       "circuit": "Yas Marina",
       "country": "Émirats arabes unis",
       "tz": "Asia/Dubai",
-      "tv": { "fr": ["Canal+ (à confirmer)"], "stream": ["f1tv"] },
+      "tv": { "fr": ["Canal+ Sport"], "stream": ["mycanal", "f1tv"] },
+      "note": "Finale de la saison. Qualifications, sprint et course principale sur Canal+ Sport ; essais sans diffusion TV annoncée en France.",
       "sessions": [
-        { "id": "essais", "kind": "essais", "label": "Essais libres", "start": "2026-12-04T07:05:00Z", "duration": 45, "status": "confirme" },
+        { "id": "essais", "kind": "essais", "label": "Essais libres", "start": "2026-12-04T07:05:00Z", "duration": 45, "status": "confirme", "tv": { "fr": [], "stream": ["f1tv"] } },
         { "id": "qualif", "kind": "qualif", "label": "Qualifications", "start": "2026-12-04T11:00:00Z", "duration": 30, "status": "confirme" },
         { "id": "sprint", "kind": "sprint", "label": "Course sprint (23 tours)", "start": "2026-12-05T12:15:00Z", "duration": 50, "status": "confirme" },
         { "id": "course", "kind": "course", "label": "Course principale (33 tours)", "start": "2026-12-06T09:15:00Z", "duration": 65, "status": "confirme" }
