@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T05:58:00Z",
-  "checkedBy": "Routine dimanche",
+  "updatedAt": "2026-12-17T16:56:00Z",
+  "checkedBy": "Routine jeudi",
   "alerts": [
     { "id": "2026-11-29-fe-djeddah-reporte", "title": "Formule E : Djeddah reporté", "text": "L'E-Prix de Djeddah (18-19 décembre) est reporté aux 16-17 avril 2027. La saison commence à Mexico le 16 janvier.", "until": "2026-12-20T00:00:00Z" }
   ],
@@ -11,6 +11,8 @@
     "fia-macau": { "name": "Direct FIA – Grand Prix de Macao", "platform": "Site officiel FIA", "url": "https://www.fia.com/events/fr-world-cup/season-2026/2026-macau-gp-live-stream" },
     "supercars": { "name": "SuperView", "platform": "Site officiel Supercars (hors Australie et Nouvelle-Zélande)", "url": "https://www.supercars.com/superview/" },
     "fe": { "name": "Formula E", "platform": "Site officiel Formula E", "url": "https://www.fiaformulae.com/" },
+    "disneyplus": { "name": "Disney+", "platform": "App / site Disney+", "url": "https://www.disneyplus.com/fr-fr" },
+    "24h-series": { "name": "24H Series (Creventic)", "platform": "YouTube", "url": "https://www.youtube.com/user/24HSeries" },
     "gtwc-au": { "name": "GTWC Australia : où regarder", "platform": "Site officiel (direct gratuit sur la chaîne YouTube GT World hors Australie)", "url": "https://www.gt-world-challenge-australia.com/about/gt-world-challenge-australia" }
   },
   "series": [
@@ -41,19 +43,6 @@
     { "id": "wsbk", "name": "WorldSBK", "short": "WSBK", "color": "#b45f5f", "group": "Moto" }
   ],
   "events": [
-    {
-      "id": "2026-supercars-sandown",
-      "series": "supercars",
-      "name": "Sandown 500",
-      "circuit": "Sandown Raceway, Melbourne",
-      "country": "Australie",
-      "tz": "Australia/Melbourne",
-      "tv": { "fr": [], "stream": ["supercars"] },
-      "note": "Course d'endurance de 500 km. Horaire du départ confirmé le jeudi.",
-      "sessions": [
-        { "id": "course", "kind": "course", "label": "Course (500 km)", "date": "2026-11-15", "status": "tbc" }
-      ]
-    },
     {
       "id": "2026-f1-las-vegas",
       "series": "f1",
@@ -294,16 +283,36 @@
       ]
     },
     {
+      "id": "2027-endurance-kyalami",
+      "series": "endurance",
+      "name": "24H de Kyalami",
+      "circuit": "Kyalami Grand Prix Circuit, Midrand",
+      "country": "Afrique du Sud",
+      "tz": "Africa/Johannesburg",
+      "tv": { "fr": [], "stream": ["24h-series"] },
+      "note": "Première manche 2027 des 24H Series. Remplace les 24H de Dubaï, déplacées à cause des incertitudes dans le Golfe.",
+      "sessions": [
+        { "id": "essais", "kind": "essais", "label": "Essais libres", "start": "2027-01-08T08:30:00Z", "duration": 120, "status": "confirme", "tv": { "fr": [], "stream": [] } },
+        { "id": "qualif", "kind": "qualif", "label": "Qualifications TCE, GT4, GTX et 992", "start": "2027-01-08T11:45:00Z", "duration": 106, "status": "provisoire", "note": "Horaire du programme officiel ; la billetterie annonce 14h à 16h30 (heure de Kyalami) pour l'ensemble des qualifications." },
+        { "id": "qualif-gt3", "kind": "qualif", "label": "Qualifications GT3", "start": "2027-01-08T13:45:00Z", "duration": 46, "status": "provisoire", "note": "Horaire du programme officiel ; la billetterie annonce 14h à 16h30 (heure de Kyalami) pour l'ensemble des qualifications." },
+        { "id": "essais-nuit", "kind": "essais", "label": "Essais de nuit", "start": "2027-01-08T17:30:00Z", "duration": 90, "status": "confirme", "tv": { "fr": [], "stream": [] } },
+        { "id": "course", "kind": "course", "label": "Course (24 h)", "start": "2027-01-09T11:00:00Z", "duration": 1440, "status": "confirme" }
+      ]
+    },
+    {
       "id": "2027-fe-mexico",
       "series": "fe",
       "name": "E-Prix de Mexico",
       "circuit": "Autódromo Hermanos Rodríguez",
       "country": "Mexique",
       "tz": "America/Mexico_City",
-      "tv": { "fr": ["Diffuseur à confirmer"], "stream": ["fe"] },
-      "note": "Ouverture de la saison 13 (Gen4), depuis le report de Djeddah.",
+      "tv": { "fr": ["Disney+"], "stream": ["disneyplus", "fe"] },
+      "note": "Ouverture de la saison 13 (Gen4), depuis le report de Djeddah. Toutes les séances en direct sur Disney+, nouveau diffuseur du championnat.",
       "sessions": [
-        { "id": "course", "kind": "course", "label": "E-Prix", "date": "2027-01-16", "status": "tbc" }
+        { "id": "el1", "kind": "essais", "label": "Essais libres 1", "start": "2027-01-15T22:15:00Z", "duration": 45, "status": "confirme" },
+        { "id": "el2", "kind": "essais", "label": "Essais libres 2", "start": "2027-01-16T13:30:00Z", "duration": 45, "status": "confirme" },
+        { "id": "qualif", "kind": "qualif", "label": "Qualifications", "start": "2027-01-16T16:00:00Z", "duration": 74, "status": "confirme" },
+        { "id": "course", "kind": "course", "label": "E-Prix", "start": "2027-01-16T21:05:00Z", "duration": 55, "status": "confirme" }
       ]
     },
     {
@@ -313,7 +322,7 @@
       "circuit": "Jeddah Corniche Circuit",
       "country": "Arabie saoudite",
       "tz": "Asia/Riyadh",
-      "tv": { "fr": ["Diffuseur à confirmer"], "stream": ["fe"] },
+      "tv": { "fr": ["Disney+"], "stream": ["disneyplus", "fe"] },
       "note": "Reporté aux 16 et 17 avril 2027 (prévu les 18 et 19 décembre 2026) à cause du conflit au Moyen-Orient. Au programme : un E-Prix classique et un E-Prix Unleashed (format court).",
       "sessions": [
         { "id": "course1", "kind": "course", "label": "Course 1", "date": "2027-04-16", "status": "tbc" },
