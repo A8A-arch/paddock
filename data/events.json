@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-20T05:58:00Z",
-  "checkedBy": "Routine dimanche",
+  "updatedAt": "2026-12-24T16:48:00Z",
+  "checkedBy": "Routine jeudi",
   "alerts": [],
   "links": {
     "mycanal": { "name": "myCANAL", "platform": "App / site Canal+", "url": "https://www.canalplus.com/" },
     "f1tv": { "name": "F1 TV Pro", "platform": "Site officiel F1 (hors France)", "url": "https://f1tv.formula1.com/" },
     "videopass": { "name": "MotoGP VideoPass", "platform": "Site officiel MotoGP", "url": "https://www.motogp.com/en/videopass" },
-    "fia-macau": { "name": "Direct FIA – Grand Prix de Macao", "platform": "Site officiel FIA", "url": "https://www.fia.com/events/fr-world-cup/season-2026/2026-macau-gp-live-stream" },
     "supercars": { "name": "SuperView", "platform": "Site officiel Supercars (hors Australie et Nouvelle-Zélande)", "url": "https://www.supercars.com/superview/" },
     "fe": { "name": "Formula E", "platform": "Site officiel Formula E", "url": "https://www.fiaformulae.com/" },
     "disneyplus": { "name": "Disney+", "platform": "App / site Disney+", "url": "https://www.disneyplus.com/fr-fr" },
@@ -41,23 +40,6 @@
     { "id": "wsbk", "name": "WorldSBK", "short": "WSBK", "color": "#b45f5f", "group": "Moto" }
   ],
   "events": [
-    {
-      "id": "2026-f1-las-vegas",
-      "series": "f1",
-      "name": "GP de Las Vegas",
-      "circuit": "Las Vegas Strip Circuit",
-      "country": "États-Unis",
-      "tz": "America/Los_Angeles",
-      "tv": { "fr": ["Canal+"], "stream": ["mycanal", "f1tv"] },
-      "note": "Course de nuit : départ samedi 20h à Las Vegas, soit dimanche matin en France. Chaîne Canal+ exacte confirmée le jeudi.",
-      "sessions": [
-        { "id": "el1", "kind": "essais", "label": "Essais libres 1", "start": "2026-11-20T00:30:00Z", "duration": 60, "status": "provisoire" },
-        { "id": "el2", "kind": "essais", "label": "Essais libres 2", "start": "2026-11-20T04:00:00Z", "duration": 60, "status": "confirme" },
-        { "id": "el3", "kind": "essais", "label": "Essais libres 3", "start": "2026-11-21T00:30:00Z", "duration": 60, "status": "provisoire" },
-        { "id": "qualif", "kind": "qualif", "label": "Qualifications", "start": "2026-11-21T04:00:00Z", "duration": 60, "status": "confirme" },
-        { "id": "course", "kind": "course", "label": "Grand Prix", "start": "2026-11-22T04:00:00Z", "duration": 120, "status": "confirme" }
-      ]
-    },
     {
       "id": "2026-f1-qatar",
       "series": "f1",
@@ -123,50 +105,6 @@
       ]
     },
     {
-      "id": "2026-motogp-portugal",
-      "series": "motogp",
-      "name": "GP du Portugal",
-      "circuit": "Autódromo Internacional do Algarve, Portimão",
-      "country": "Portugal",
-      "tz": "Europe/Lisbon",
-      "tv": { "fr": ["Canal+"], "stream": ["mycanal", "videopass"] },
-      "note": "Horaires basés sur le format habituel du MotoGP, confirmés le jeudi.",
-      "sessions": [
-        { "id": "el1", "kind": "essais", "label": "Essais libres 1", "start": "2026-11-20T10:45:00Z", "duration": 45, "status": "provisoire" },
-        { "id": "practice", "kind": "essais", "label": "Practice", "start": "2026-11-20T15:00:00Z", "duration": 60, "status": "provisoire" },
-        { "id": "el2", "kind": "essais", "label": "Essais libres 2", "start": "2026-11-21T10:10:00Z", "duration": 30, "status": "provisoire" },
-        { "id": "qualif", "kind": "qualif", "label": "Qualifications", "start": "2026-11-21T10:50:00Z", "duration": 40, "status": "provisoire" },
-        { "id": "sprint", "kind": "sprint", "label": "Sprint", "start": "2026-11-21T15:00:00Z", "duration": 30, "status": "provisoire" },
-        { "id": "course", "kind": "course", "label": "Grand Prix", "start": "2026-11-22T13:00:00Z", "duration": 45, "status": "provisoire" }
-      ]
-    },
-    {
-      "id": "2026-moto2-portugal",
-      "series": "moto2",
-      "name": "GP du Portugal",
-      "circuit": "Autódromo Internacional do Algarve, Portimão",
-      "country": "Portugal",
-      "tz": "Europe/Lisbon",
-      "tv": { "fr": ["Canal+"], "stream": ["mycanal", "videopass"] },
-      "note": "Horaire repris du programme 2025, confirmé le jeudi.",
-      "sessions": [
-        { "id": "course", "kind": "course", "label": "Course", "start": "2026-11-22T11:15:00Z", "duration": 40, "status": "provisoire" }
-      ]
-    },
-    {
-      "id": "2026-moto3-portugal",
-      "series": "moto3",
-      "name": "GP du Portugal",
-      "circuit": "Autódromo Internacional do Algarve, Portimão",
-      "country": "Portugal",
-      "tz": "Europe/Lisbon",
-      "tv": { "fr": ["Canal+"], "stream": ["mycanal", "videopass"] },
-      "note": "Horaire repris du programme 2025, confirmé le jeudi.",
-      "sessions": [
-        { "id": "course", "kind": "course", "label": "Course", "start": "2026-11-22T14:30:00Z", "duration": 40, "status": "provisoire" }
-      ]
-    },
-    {
       "id": "2026-motogp-valencia",
       "series": "motogp",
       "name": "GP de Valence",
@@ -220,32 +158,6 @@
       ]
     },
     {
-      "id": "2026-macau-gt-world-cup",
-      "series": "fia-gt-wc",
-      "name": "Macao",
-      "circuit": "Circuit de Guia",
-      "country": "Macao",
-      "tz": "Asia/Macau",
-      "tv": { "fr": [], "stream": ["fia-macau"] },
-      "note": "Programme du 73e Grand Prix de Macao (19 au 22 novembre). Plateforme de diffusion confirmée le jeudi.",
-      "sessions": [
-        { "id": "qualif-race", "kind": "qualif", "label": "Course de qualification", "date": "2026-11-21", "status": "tbc" },
-        { "id": "course", "kind": "course", "label": "Course principale", "date": "2026-11-22", "status": "tbc" }
-      ]
-    },
-    {
-      "id": "2026-macau-gp-fr",
-      "series": "fia-fr-wc",
-      "name": "Grand Prix de Macao",
-      "circuit": "Circuit de Guia",
-      "country": "Macao",
-      "tz": "Asia/Macau",
-      "tv": { "fr": [], "stream": ["fia-macau"] },
-      "sessions": [
-        { "id": "course", "kind": "course", "label": "Grand Prix", "date": "2026-11-22", "status": "tbc" }
-      ]
-    },
-    {
       "id": "2026-supercars-adelaide",
       "series": "supercars",
       "name": "Adelaide Grand Final",
@@ -291,8 +203,8 @@
       "note": "Première manche 2027 des 24H Series. Remplace les 24H de Dubaï, déplacées à cause des incertitudes dans le Golfe.",
       "sessions": [
         { "id": "essais", "kind": "essais", "label": "Essais libres", "start": "2027-01-08T08:30:00Z", "duration": 120, "status": "confirme", "tv": { "fr": [], "stream": [] } },
-        { "id": "qualif", "kind": "qualif", "label": "Qualifications TCE, GT4, GTX et 992", "start": "2027-01-08T11:45:00Z", "duration": 106, "status": "provisoire", "note": "Horaire du programme officiel ; la billetterie annonce 14h à 16h30 (heure de Kyalami) pour l'ensemble des qualifications." },
-        { "id": "qualif-gt3", "kind": "qualif", "label": "Qualifications GT3", "start": "2027-01-08T13:45:00Z", "duration": 46, "status": "provisoire", "note": "Horaire du programme officiel ; la billetterie annonce 14h à 16h30 (heure de Kyalami) pour l'ensemble des qualifications." },
+        { "id": "qualif", "kind": "qualif", "label": "Qualifications TCE, GT4, GTX et 992", "start": "2027-01-08T11:45:00Z", "duration": 106, "status": "confirme" },
+        { "id": "qualif-gt3", "kind": "qualif", "label": "Qualifications GT3", "start": "2027-01-08T13:45:00Z", "duration": 46, "status": "confirme" },
         { "id": "essais-nuit", "kind": "essais", "label": "Essais de nuit", "start": "2027-01-08T17:30:00Z", "duration": 90, "status": "confirme", "tv": { "fr": [], "stream": [] } },
         { "id": "course", "kind": "course", "label": "Course (24 h)", "start": "2027-01-09T11:00:00Z", "duration": 1440, "status": "confirme" }
       ]
